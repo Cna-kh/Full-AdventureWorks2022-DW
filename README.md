@@ -1,4 +1,4 @@
-# 🏭 AdventureWorks Manufacturing Data Warehouse (Educational Project)
+# 🏭 AdventureWorks Data Warehouse (Educational Project)
 
 ## 🧠 Purpose
 
